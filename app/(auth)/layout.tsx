@@ -19,6 +19,7 @@ export default async function AuthLayout({
     redirect("/service-unavailable");
   }
 
-  return <><AuthBackGuard />
-{children}</>;
+  return <>
+  <AuthBackGuard />
+  {children}</>;
 }
